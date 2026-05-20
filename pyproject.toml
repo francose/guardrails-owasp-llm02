@@ -1,0 +1,21 @@
+[project]
+name = "owasp_llm02_output_scanner"
+version = "0.1.0"
+description = "Guardrails AI validator that detects OWASP LLM02 insecure output handling patterns: credential leaks, XSS, SQL injection, shell commands, and path traversal."
+authors = [{ name = "Sadik Erisen", email = "13445813+francose@users.noreply.github.com" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">= 3.8.1"
+dependencies = ["guardrails-ai>=0.4.0"]
+
+[project.optional-dependencies]
+dev = ["pyright", "pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pyright]
+pythonVersion = "3.8"
